@@ -21,7 +21,7 @@ python -m venv .venv
 ```
 
 1. Læg billedserien i en mappe, og sæt `BILLEDMAPPE` i den øverste celle.
-2. Tag et eller flere kalibreringsbilleder med lys forfra og fra samme kameraposition som serien. Sæt `KALIBRERINGSBILLEDER` (liste af filnavne eller mønstre som `"data/kalib/*.jpg"`).
+2. Tag et eller flere kalibreringsbilleder med lys forfra og fra samme kameraposition som serien, og læg dem i `data/kalibrering/`. Gennemsnittet af alle billederne bruges. En anden placering sættes i `KALIBRERINGSBILLEDER` (liste af filnavne eller mønstre).
 3. Kontrollér `LINEAL_X`: x-området på linealen, hvor alle streger findes.
 4. Kør alle celler.
 
