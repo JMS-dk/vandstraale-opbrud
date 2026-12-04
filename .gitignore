@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Billeder og resultater holdes uden for git
+data/
+output/
+*.jpg
+*.jpeg
+*.dng
